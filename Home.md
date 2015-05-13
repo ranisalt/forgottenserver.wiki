@@ -1,5 +1,5 @@
 ### The Forgotten Server Wiki
-**[[Compiling]]**: [[Arch Linux|Compiling-on-Arch-Linux]], [[CentOS|Compiling-on-CentOS]], [[Debian GNU/Linux|Compiling-on-Debian GNU-Linux]], [[Fedora|Compiling-on-Fedora]], [[FreeBSD|Compiling-on-FreeBSD]], [[Gentoo|Compiling-on-Gentoo]], [[Mac OS X|Compiling-on-Mac-OS-X]], [[Ubuntu|Compiling-on-Ubuntu]], [[Windows|Compiling-on-Windows]]
+**[[Compiling]]**: [[Arch Linux|Compiling-on-Arch-Linux]], [[CentOS|Compiling-on-CentOS]], [[Debian GNU/Linux|Compiling-on-Debian GNU-Linux]], [[Fedora|Compiling-on-Fedora]], [[FreeBSD|Compiling-on-FreeBSD]], [[Gentoo|Compiling-on-Gentoo]], [[Mac OS X|Compiling-on-Mac-OS-X]], [[Ubuntu|Compiling-on-Ubuntu]], [[Windows|Compiling-on-Windows]], [[Speed up recompilation|Speed-up-recompilation-with-ccache]]
 
 **[Scripting](wiki/Script-Interface)**: [[actions|Interface:Actions]], [[chat channels|Interface:Chat Channel Events]], [[creature scripts|Interface:Creature Events]], [[global events|Interface:Global Events]], [[monster|Interface:Monster Events]], [[movements|Interface:Movements]], [[NPC|Interface:NPCs]], [[raids|Interface:Raids]], [[talk actions|Interface:Talkactions]], [[weapons|Interface:Weapons]]
 
